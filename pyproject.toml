@@ -1,0 +1,11 @@
+[project]
+name = "first-nn"
+version = "0.1.0"
+description = "Simple TensorFlow regression example"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy==2.4.3",
+  "scikit-learn==1.8.0",
+  "tensorflow==2.21.0",
+  "torch>=2.10.0",
+]
